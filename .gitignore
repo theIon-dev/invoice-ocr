@@ -1,0 +1,23 @@
+# 敏感信息
+.env
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# PaddleOCR 模型缓存(体积大,不上传)
+.paddleocr/
+models/
+
+# 输出文件
+output/
+*.xlsx
+
+# 系统
+.DS_Store
+.idea/
+.vscode/
